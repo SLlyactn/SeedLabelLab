@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+*.log
+*.pt
+*.onnx
+demo-*/
+lab-demo/
+sample/
+dataset/
+staging/
